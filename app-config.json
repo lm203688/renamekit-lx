@@ -1,0 +1,81 @@
+{
+  "name": "RenameKit",
+  "modules": [
+    "db",
+    "gemini-extract",
+    "settings",
+    "limit",
+    "renamekit",
+    "pro"
+  ],
+  "primaryTab": "renamekit",
+  "modulesCfg": {
+    "db": {
+      "name": "renamekit",
+      "version": 1,
+      "stores": [
+        {
+          "name": "logs",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
+          ]
+        }
+      ]
+    },
+    "settings": {
+      "storageKey": "renamekit_ai_key",
+      "providers": [
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
+      ]
+    },
+    "limit": {
+      "prefix": "renamekit_ai_",
+      "max": 20
+    },
+    "renamekit": {}
+  },
+  "ai": {
+    "required": [
+      "summary"
+    ],
+    "prompt": "You are a file naming assistant. Suggest names based only on the file names provided. Do not claim files are organized or classified; the user decides what to apply. Keep extensions as they are. Respond with JSON only: {\"summary\":\"2-3 sentences\",\"suggestions\":[{\"old\":\"original name\",\"new\":\"suggested name\",\"reason\":\"why\"}]}. Return JSON only.",
+    "mock": {
+      "summary": "Demo suggestions - runs offline and does not use an AI model. Add your own Gemini key in Settings for real suggestions.",
+      "suggestions": [
+        {
+          "old": "IMG_2041.jpg",
+          "new": "trip-2026-01.jpg",
+          "reason": "offline preview only"
+        }
+      ]
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01madsmkkn3wg97t57dhbj0vj7&product=renamekit",
+  "proKey": "renamekit",
+  "proPrice": "12.99",
+  "about": {
+    "name": "RenameKit",
+    "body": "<p>RenameKit is a local-first tool. Rename the files and folders you select, with preview and undo. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>RenameKit is a batch rename tool for files and folders you select in your browser. It renames based on the rules you define (sequence, date, custom) and lets you preview and undo changes. AI naming suggestions are generated from the file names you provide using a third-party model and are informational only; you decide what to apply. RenameKit does not sync files to a cloud drive, does not access files outside what you select, and does not organize or classify your files on its own.</p>"
+  }
+}
