@@ -1,0 +1,115 @@
+{
+  "name": "RenameKit",
+  "shortName": "RenameKit",
+  "tagline": "Batch rename with preview, undo, and AI naming",
+  "description": "Rename the files and folders you select in your browser using sequence, date, or custom rules, preview every change, and undo. Bring your own Gemini key for AI naming suggestions. RenameKit renames only what you select. No servers, no accounts, no telemetry.",
+  "theme": "#059669",
+  "category": "Productivity",
+  "price": 12.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "receipt",
+  "free": {
+    "text": "Unlimited batch rename with preview and undo, plus up to ~20 AI naming runs per month",
+    "aiLimit": "up to ~20 AI naming runs per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI naming runs and export of rules and checklists",
+    "price": "$12.99 once"
+  },
+  "features": [
+    "Choose a folder (Chromium) or select files and folders in your browser",
+    "Rename rules: sequence {n}, date, prefix/suffix, keep the extension",
+    "Preview every change before you apply (review is required)",
+    "Undo the last rename in the session",
+    "AI naming suggestions from the file names you provide (bring your own Gemini key)",
+    "Export rules and rename checklists (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Scope",
+      "value": "Renames only the files and folders you select in your browser"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Safety",
+      "value": "Preview first, undo available, keep a backup"
+    },
+    {
+      "label": "Price",
+      "value": "$12.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "RenameKit vs subscription tools",
+    "headers": [
+      "RenameKit",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$12.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Can RenameKit rename anything on my computer?",
+      "a": "No. RenameKit is a batch rename tool for the files and folders you select in your browser. It does not access files outside your selection and does not organize, classify, or sync your files on its own."
+    },
+    {
+      "q": "Is it safe?",
+      "a": "Review the preview before you apply, and keep a backup of important files. Undo restores the last rename in the session."
+    },
+    {
+      "q": "How do the AI naming suggestions work?",
+      "a": "They use a bring-your-own-key model. The file names you provide are sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request. You decide what to apply."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited batch rename with preview and undo is free, plus up to ~20 AI naming runs per month. Pro unlocks unlimited AI naming runs and export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$12.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + batch rename with preview and undo.",
+  "keywords": [
+    "batch rename",
+    "rename files",
+    "rename sequence",
+    "rename preview",
+    "rename undo",
+    "ai naming",
+    "local",
+    "offline",
+    "privacy",
+    "file names"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "RenameKit: Batch rename with preview, undo, and AI naming, $12.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
