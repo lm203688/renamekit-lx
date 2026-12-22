@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="32" ry="32" fill="#b45309"/>
+  <rect x="40" y="34" width="112" height="124" rx="12" ry="12" fill="#ffffff" fill-opacity="0.92"/>
+  <rect x="56" y="56" width="80" height="10" rx="5" ry="5" fill="#b45309" fill-opacity="0.55"/>
+  <rect x="56" y="78" width="60" height="10" rx="5" ry="5" fill="#b45309" fill-opacity="0.55"/>
+  <rect x="56" y="100" width="70" height="10" rx="5" ry="5" fill="#b45309" fill-opacity="0.55"/>
+  <circle cx="132" cy="134" r="22" fill="#b45309"/>
+  <text x="132" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">P</text>
+</svg>
